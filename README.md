@@ -36,4 +36,3 @@ Je construis un projet Symfony complet (API, tests, Docker, CI, déploiement), i
 
 - LinkedIn : [linkedin.com/in/TON-PROFIL]([https://www.linkedin.com/in/TON-PROFIL](https://www.linkedin.com/in/lukas-bourcier-327b392b5/)
 - Email : bourcier.lukas44@gmail.com
-- CV : [lien vers ton CV](#)
